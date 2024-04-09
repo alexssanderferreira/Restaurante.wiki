@@ -1,4 +1,4 @@
-# Requisitos:
+# Requisitos Funcionais:
 
 ## Gerenciamento de Cartões: 
 
@@ -52,8 +52,9 @@
 
 - Os itens do menu devem ser agrupados por categorias. 
 
-_________________________________________________________________________________________________________
 
+#Requisitos Não Funcionais:
+ 
 ### Usabilidade: 
 
 - A interface do sistema deve ser intuitiva e fácil de usar para clientes e funcionários do restaurante. 
