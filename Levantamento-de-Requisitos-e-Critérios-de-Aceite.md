@@ -1,10 +1,8 @@
-# Levantamento de Requisitos e Critérios de Aceite 
+# Requisitos Funcionais: 
 
-## Requisitos Funcionais: 
+## Gerenciamento de Cartões: 
 
-### Gerenciamento de Cartões: 
-
-#### Associação de Cartão a Cliente: 
+### Associação de Cartão a Cliente: 
 
 - O sistema deve permitir que os funcionários associem um cartão existente a um cliente quando este chegar ao restaurante. 
 
@@ -14,21 +12,21 @@
 
 - Os cartões devem ter um número único. 
 
-#### Estados de Cartão: 
+### Estados de Cartão: 
 
 - Os cartões podem ter três estados: Ativo, Inativo e Bloqueado. 
 
 - Os estados dos cartões devem ser refletidos corretamente no sistema. 
 
-#### Bloqueio de Cartão: 
+### Bloqueio de Cartão: 
 
 - O sistema deve permitir que os funcionários do restaurante bloqueiem um cartão caso o cliente o perca. 
 
 - Um cartão bloqueado não pode ser usado para fazer pedidos até que seja desbloqueado. 
 
-### Gestão de Pedidos: 
+## Gestão de Pedidos: 
 
-#### Realização de Pedidos: 
+### Realização de Pedidos: 
 
 - Os clientes devem poder fazer pedidos usando o cartão associado ao seu perfil. 
 
@@ -36,7 +34,7 @@
 
 - Os pedidos devem ser associados a um cartão específico. 
 
-#### Estados de Pedido: 
+### Estados de Pedido: 
 
 - Os pedidos podem passar pelos seguintes estados: Aguardando, Em Preparação, Pronto, Entregue e Cancelado. 
 
@@ -44,9 +42,9 @@
 
  
 
-### Catálogo de Itens do Menu: 
+## Catálogo de Itens do Menu: 
 
-#### Gestão do Catálogo: 
+### Gestão do Catálogo: 
 
 - Os funcionários devem poder adicionar, remover e atualizar itens do menu e suas categorias. 
 
@@ -56,34 +54,34 @@
 
 ## Requisitos Não Funcionais: 
 
-#### Usabilidade: 
+### Usabilidade: 
 
 - A interface do sistema deve ser intuitiva e fácil de usar para clientes e funcionários do restaurante. 
 
 - Os menus e opções devem ser apresentados de forma clara e organizada. 
 
-#### Segurança: 
+### Segurança: 
 
 - Os dados dos clientes, cartões e pedidos devem ser armazenados de forma segura. 
 
 - O acesso às funcionalidades administrativas do sistema deve ser restrito aos funcionários autorizados. 
 
-#### Desempenho: 
+### Desempenho: 
 
 - O sistema deve ser capaz de lidar com um grande volume de pedidos simultâneos durante o horário de funcionamento. 
 
  
 
-## Critérios de Aceite: 
+# Critérios de Aceite: 
 
-#### Associação de Cartão: 
+### Associação de Cartão: 
 
 - Os funcionários devem poder associar um cartão a um cliente sem erros. 
 
 - Um cartão não pode ser associado a mais de um cliente. 
 
 
-#### Realização de Pedidos: 
+### Realização de Pedidos: 
 
 - Os clientes devem conseguir fazer pedidos usando o cartão associado ao seu perfil sem erros. 
 
@@ -95,7 +93,7 @@
 
  
 
-#### Gestão do Catálogo de Itens do Menu: 
+### Gestão do Catálogo de Itens do Menu: 
 
 - Os funcionários devem poder adicionar, remover e atualizar itens do menu e suas categorias sem erros. 
 
