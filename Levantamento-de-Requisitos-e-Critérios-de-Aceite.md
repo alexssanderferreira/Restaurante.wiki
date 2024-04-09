@@ -6,7 +6,7 @@
 
 #### Associação de Cartão a Cliente: 
 
-##### - O sistema deve permitir que os funcionários associem um cartão existente a um cliente quando este chegar ao restaurante. 
+- O sistema deve permitir que os funcionários associem um cartão existente a um cliente quando este chegar ao restaurante. 
 
 ##### - O cliente deverá registrar uma senha numérica de 4 dígitos para o uso do cartão. 
 
