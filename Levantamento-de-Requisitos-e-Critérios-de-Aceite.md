@@ -1,4 +1,4 @@
-# Requisitos Funcionais: 
+# Requisitos:
 
 ## Gerenciamento de Cartões: 
 
@@ -52,7 +52,7 @@
 
 - Os itens do menu devem ser agrupados por categorias. 
 
-## Requisitos Não Funcionais: 
+_________________________________________________________________________________________________________
 
 ### Usabilidade: 
 
@@ -71,7 +71,7 @@
 - O sistema deve ser capaz de lidar com um grande volume de pedidos simultâneos durante o horário de funcionamento. 
 
  
-
+_________________________________________________________________________________________________________
 # Critérios de Aceite: 
 
 ### Associação de Cartão: 
