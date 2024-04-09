@@ -8,17 +8,17 @@
 
 - O sistema deve permitir que os funcionários associem um cartão existente a um cliente quando este chegar ao restaurante. 
 
-##### - O cliente deverá registrar uma senha numérica de 4 dígitos para o uso do cartão. 
+- O cliente deverá registrar uma senha numérica de 4 dígitos para o uso do cartão. 
 
-##### - Cada cliente só pode ter um único cartão associado a ele. 
+- Cada cliente só pode ter um único cartão associado a ele. 
 
-##### - Os cartões devem ter um número único. 
+- Os cartões devem ter um número único. 
 
-#### Estados de Cartão: 
+#### - Estados de Cartão: 
 
-##### - Os cartões podem ter três estados: Ativo, Inativo e Bloqueado. 
+- Os cartões podem ter três estados: Ativo, Inativo e Bloqueado. 
 
-##### - Os estados dos cartões devem ser refletidos corretamente no sistema. 
+- Os estados dos cartões devem ser refletidos corretamente no sistema. 
 
 #### Bloqueio de Cartão: 
 
