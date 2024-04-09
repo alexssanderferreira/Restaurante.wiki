@@ -40,8 +40,6 @@
 
 - Os estados dos pedidos devem ser atualizados conforme avançam pelo ciclo de vida. 
 
- 
-
 ## Catálogo de Itens do Menu: 
 
 ### Gestão do Catálogo: 
@@ -53,7 +51,7 @@
 - Os itens do menu devem ser agrupados por categorias. 
 
 
-#Requisitos Não Funcionais:
+# Requisitos Não Funcionais:
  
 ### Usabilidade: 
 
@@ -72,7 +70,6 @@
 - O sistema deve ser capaz de lidar com um grande volume de pedidos simultâneos durante o horário de funcionamento. 
 
  
-_________________________________________________________________________________________________________
 # Critérios de Aceite: 
 
 ### Associação de Cartão: 
